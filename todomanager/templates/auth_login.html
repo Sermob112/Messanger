@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Вход — ToDo Manager{% endblock %}
+
+{% block content %}
+<section class="auth-wrap">
+  <div class="auth-card">
+    <h1 class="auth-title">Вход</h1>
+    <p class="auth-subtitle">Продолжи работу со списком задач</p>
+
+    <form id="auth-form" class="auth-form" novalidate>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="username" required>
+        <small class="hint" data-for="email"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password" placeholder="••••••••" autocomplete="current-password" required>
+        <small class="hint" data-for="password"></small>
+      </div>
+
+      <div class="form-row">
+        <label class="checkbox">
+          <input id="remember" type="checkbox">
+          <span>Запомнить меня</span>
+        </label>
+
+        <a href="#" class="muted-link">Забыли пароль?</a>
+      </div>
+
+      <button type="submit" class="auth-submit">Войти</button>
+    </form>
+
+    <div class="auth-alt">
+      <span class="muted">Нет аккаунта?</span>
+      <a href="#" class="link">Зарегистрироваться</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+  <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+  <script src="{% static 'js/auth.js' %}"></script>
+{% endblock %}

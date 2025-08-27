@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Домашняя — ToDo Manager{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <h1>Добро пожаловать, уебаны!!!</h1>
+  <p class="subtitle">Простой менеджер задач на Django специально для вас уебков нулевых</p>
+  <div class="actions">
+    <a href="{% url 'login' %}" class="btn-accent">Войти</a>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Мои задачи, блять!</h2>
+
+  <form id="todo-form" class="todo-form">
+    <input id="todo-input" type="text" placeholder="Новая задача..." autocomplete="off" />
+    <button type="submit">Добавить хуйню</button>
+  </form>
+
+  <ul id="todo-list" class="todo-list">
+    <!-- Задачи сюда  -->
+  </ul>
+
+  <div class="controls">
+    <button id="clear-all" class="secondary">Очистить всё</button>
+  </div>
+</section>
+{% endblock %}
